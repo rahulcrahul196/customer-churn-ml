@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Model generates predictions for all 32 records without errors. ,32 predictions generated; 0 missing predictions.,PASS,T01_normal.png
+T02,Missing or empty input,Model should handle missing values or report a clear validation error.,ValueError : LogisticRegression doesnot accept NaN values directly.,PASS,T02_missing.png
+T03,Constraint violation,Negative tenure is rejected before prediction.,ValueError :Tenure months cannot be negative.,PASS,T03_Invalid.png
